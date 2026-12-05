@@ -738,7 +738,7 @@ export const SettingsModal = ({ settings, setSettings, onClose }: SettingsModalP
                       animation: 'appleSpringSig 500ms cubic-bezier(0.16, 1, 0.3, 1) 160ms both',
                     }}
                   >
-                    — Made by <span className="text-neutral-800 dark:text-neutral-200 font-semibold">Azie</span>, for <span className="text-neutral-800 dark:text-neutral-200 font-semibold">Jah</span>.
+                    — Made by <span className="text-neutral-800 dark:text-neutral-200 font-semibold">Matlih</span>.
                   </div>
                 </div>
               </>
